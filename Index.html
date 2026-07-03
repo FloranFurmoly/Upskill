@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masood Online Shop | Premium Menswear</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+<link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="bg-glow"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- ====== HEADER ====== -->
+  <header id="mainHeader">
+    <div class="nav-container">
+      <a href="#" class="logo" data-page="home">
+        <div class="monogram">M</div>
+        <div class="brand-name">Masood <span>Online</span> Shop</div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" data-page="home" class="active"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="#" data-page="catalogue"><i class="fas fa-tshirt"></i> Catalogue</a></li>
+        <li><a href="#" data-page="about"><i class="fas fa-info-circle"></i> About</a></li>
+        <li><a href="#" data-page="contact"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="search-icon" onclick="alert('🔍 Search coming soon.')"><i class="fas fa-search"></i></div>
+        <div class="cart-toggle" id="cartToggle">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge" id="cartBadge">0</span>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== HOME ====== -->
+  <section class="page active" id="home">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="tag"><i class="fas fa-certificate"></i> Since 2024</div>
+          <h1>
+            Tailored for<br />
+            <span class="highlight">The Modern Man</span>
+          </h1>
+          <p>
+            Discover a curated collection of premium menswear — where timeless
+            elegance meets contemporary comfort. Every piece tells a story of
+            craftsmanship.
+          </p>
+          <div class="hero-buttons">
+            <a href="#" class="btn" data-page="catalogue">
+              <i class="fas fa-shopping-bag"></i> Explore Collection
+            </a>
+            <a href="#" class="btn btn-outline" data-page="about">
+              <i class="fas fa-arrow-right"></i> Our Story
+            </a>
+          </div>
+        </div>
+
+        <!-- 360° Rotator -->
+        <div class="hero-rotator">
+          <div class="rotator-ring" id="rotatorRing">
+            <div class="item"><i class="fas fa-tshirt"></i><span>Shirts</span></div>
+            <div class="item"><i class="fas fa-socks"></i><span>Socks</span></div>
+            <div class="item"><i class="fas fa-hat-cowboy"></i><span>Hats</span></div>
+            <div class="item"><i class="fas fa-shoe-prints"></i><span>Shoes</span></div>
+            <div class="item"><i class="fas fa-user-tie"></i><span>Suits</span></div>
+            <div class="item"><i class="fas fa-bell"></i><span>Belts</span></div>
+            <div class="item"><i class="fas fa-watch"></i><span>Watches</span></div>
+            <div class="item"><i class="fas fa-glasses"></i><span>Glasses</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-grid">
+        <div class="stat-item"><div class="number">120+</div><div class="label">Premium Styles</div></div>
+        <div class="stat-item"><div class="number">4.9★</div><div class="label">Customer Rating</div></div>
+        <div class="stat-item"><div class="number">3k+</div><div class="label">Happy Clients</div></div>
+        <div class="stat-item"><div class="number">98%</div><div class="label">Satisfaction</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CATALOGUE ====== -->
+  <section class="page" id="catalogue">
+    <div class="container">
+      <div class="catalogue-header">
+        <h2><i class="fas fa-tshirt"></i> Our Collection</h2>
+        <p>20 premium essentials — curated for the discerning gentleman</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="shirt">Shirts</button>
+        <button class="filter-btn" data-filter="pants">Pants</button>
+        <button class="filter-btn" data-filter="jacket">Jackets</button>
+        <button class="filter-btn" data-filter="suit">Suits</button>
+        <button class="filter-btn" data-filter="shoes">Shoes</button>
+        <button class="filter-btn" data-filter="accessory">Accessories</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="page" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="sub"><i class="fas fa-asterisk" style="color:var(--gold);margin-right:8px;"></i> About Masood Online Shop</span>
+          <h2>Where Craftsmanship<br />Meets Modernity</h2>
+          <p>
+            <strong>Masood Online Shop</strong> was born from a passion for style and a
+            commitment to quality. We believe that every man deserves to look and
+            feel his best, without compromise.
+          </p>
+          <p>
+            From our humble beginnings to a trusted online destination, we curate
+            each piece with care — ensuring every item meets our high standards of
+            craftsmanship, comfort, and timeless design.
+          </p>
+
+          <div class="mission-vision">
+            <div class="mv-card">
+              <h4><i class="fas fa-bullseye"></i> Our Vision</h4>
+              <p>To become the global benchmark for men who value style, quality, and authenticity — empowering individuality through fashion.</p>
+            </div>
+            <div class="mv-card">
+              <h4><i class="fas fa-heart"></i> Our Mission</h4>
+              <p>To deliver premium menswear with exceptional service, making elegance accessible, effortless, and enduring for every man.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&h=400&fit=crop&crop=center" alt="About Masood Online Shop" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section class="page" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <span class="sub"><i class="fas fa-paper-plane" style="color:var(--gold);margin-right:8px;"></i> Connect</span>
+          <h2>Get in Touch</h2>
+          <p style="color:var(--text-muted);margin-bottom:28px;">We're here to help. Reach out anytime.</p>
+
+          <div class="contact-detail">
+            <i class="fas fa-user"></i>
+            <div class="text"><strong>Mohammad Masood Furmoly</strong><span>Founder &amp; CEO</span></div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-phone-alt"></i>
+            <div class="text"><strong>Phone</strong><span>0791858733</span></div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-envelope"></i>
+            <div class="text"><strong>Email</strong><span>masoodfurmoly05@gmail.com</span></div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-map-marker-alt"></i>
+            <div class="text"><strong>Address</strong><span>Adjacent to the 3rd district police station, Kabul, Afghanistan</span></div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3><i class="fas fa-pen-fancy" style="color:var(--gold);margin-right:10px;"></i> Send a Message</h3>
+          <p>We'll get back to you within 24 hours.</p>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="cname">Your Name</label>
+              <input type="text" id="cname" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="cemail">Email Address</label>
+              <input type="email" id="cemail" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="cmsg">Message</label>
+              <textarea id="cmsg" placeholder="How can we assist you?" required></textarea>
+            </div>
+            <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <div class="container">
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p>&copy; 2026 <span>Masood Online Shop</span> — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ====== CART SIDEBAR ====== -->
+  <div id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag" style="color:var(--gold);margin-right:10px;"></i>Your Cart</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p style="color:var(--text-muted);text-align:center;padding:40px 0;">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="total"><span>Total</span> <span id="cartTotal">$0.00</span></div>
+      <button class="btn" onclick="alert('🛒 Proceeding to checkout...')"><i class="fas fa-lock"></i> Checkout</button>
+    </div>
+  </div>
+
+  <!-- ====== QUICK VIEW MODAL ====== -->
+  <div id="quickViewModal">
+    <div class="modal-content">
+      <button class="close-modal" id="modalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-img"><img id="modalImg" src="" alt="product" /></div>
+      <div class="modal-info">
+        <h2 id="modalName">Product Name</h2>
+        <div class="cat" id="modalCategory">Category</div>
+        <div class="desc" id="modalSpecs">Specifications</div>
+        <div class="price" id="modalPrice">$0.00</div>
+        <button class="btn" id="modalAddBtn"><i class="fas fa-plus"></i> Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== BACK TO TOP ====== -->
+  <button id="backToTop" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script>
+    // ============================================================
+    // DATA – 20 Men's Clothing Items (all relevant men's fashion)
+    // ============================================================
+    const products = [{
+      id: 1,
+      name: "Classic Oxford Shirt",
+      category: "shirt",
+      price: 45.99,
+      specs: "100% Cotton, Regular Fit, Button-Down",
+      image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 2,
+      name: "Slim Fit Chinos",
+      category: "pants",
+      price: 59.50,
+      specs: "98% Cotton, 2% Elastane, Slim Fit",
+      image: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 3,
+      name: "Leather Bomber Jacket",
+      category: "jacket",
+      price: 129.00,
+      specs: "Genuine Leather, Zip Front, Ribbed Cuffs",
+      image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 4,
+      name: "Wool Blend Suit",
+      category: "suit",
+      price: 249.00,
+      specs: "80% Wool, 20% Polyester, 2-Piece",
+      image: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 5,
+      name: "Canvas Sneakers",
+      category: "shoes",
+      price: 69.99,
+      specs: "Canvas Upper, Rubber Sole, Lace-Up",
+      image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 6,
+      name: "Leather Belt",
+      category: "accessory",
+      price: 34.50,
+      specs: "Genuine Leather, Silver Buckle, 38mm",
+      image: "https://images.unsplash.com/photo-1598532162818-52e8639fc0fa?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 7,
+      name: "Polo Shirt",
+      category: "shirt",
+      price: 39.99,
+      specs: "100% Pique Cotton, Ribbed Collar, 3-Button",
+      image: "https://images.unsplash.com/photo-1586363104863-a0ae387c0f05?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 8,
+      name: "Cargo Pants",
+      category: "pants",
+      price: 64.00,
+      specs: "Cotton Blend, 6 Pockets, Relaxed Fit",
+      image: "https://images.unsplash.com/photo-1513963832881-3d11bedfc0fc?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 9,
+      name: "Quilted Puffer Jacket",
+      category: "jacket",
+      price: 99.00,
+      specs: "Nylon Shell, Down Fill, Hooded",
+      image: "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 10,
+      name: "Tailored Blazer",
+      category: "suit",
+      price: 189.00,
+      specs: "Wool Blend, Single-Breasted, Notch Lapel",
+      image: "https://images.unsplash.com/photo-1589310243380-96a5483213a8?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 11,
+      name: "Leather Chelsea Boots",
+      category: "shoes",
+      price: 149.00,
+      specs: "Full-Grain Leather, Elastic Side Panels",
+      image: "https://images.unsplash.com/photo-1603808033192-82f9919ab122?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 12,
+      name: "Aviator Sunglasses",
+      category: "accessory",
+      price: 89.00,
+      specs: "Metal Frame, Polarized Lenses, UV400",
+      image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 13,
+      name: "Linen Button-Up",
+      category: "shirt",
+      price: 55.00,
+      specs: "100% Linen, Breathable, Relaxed Fit",
+      image: "https://images.unsplash.com/photo-1598032895397-b7e5b3f34056?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 14,
+      name: "Jogger Sweatpants",
+      category: "pants",
+      price: 44.99,
+      specs: "Cotton-Poly Blend, Drawstring, Tapered",
+      image: "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 15,
+      name: "Denim Trucker Jacket",
+      category: "jacket",
+      price: 79.00,
+      specs: "100% Cotton Denim, Button Front, 4 Pockets",
+      image: "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 16,
+      name: "Three-Piece Suit",
+      category: "suit",
+      price: 329.00,
+      specs: "Wool Blend, Vest Included, Classic Fit",
+      image: "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 17,
+      name: "Running Trainers",
+      category: "shoes",
+      price: 89.99,
+      specs: "Mesh Upper, Cushioned Sole, Breathable",
+      image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 18,
+      name: "Leather Wallet",
+      category: "accessory",
+      price: 29.50,
+      specs: "Genuine Leather, 6 Card Slots, RFID",
+      image: "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 19,
+      name: "Henley Shirt",
+      category: "shirt",
+      price: 32.00,
+      specs: "Cotton Blend, 3-Button Placket, Slim Fit",
+      image: "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&h=300&fit=crop&crop=center"
+    }, {
+      id: 20,
+      name: "Formal Trousers",
+      category: "pants",
+      price: 72.50,
+      specs: "Wool Blend, Pleated Front, Flat Back",
+      image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=300&fit=crop&crop=center"
+    }];
+
+    // Mark first 3 as featured
+    products.forEach((p, i) => p.featured = i < 3);
+
+    // ============================================================
+    // STATE
+    // ============================================================
+    let cart = [];
+    let currentFilter = 'all';
+
+    // ============================================================
+    // DOM REFS
+    // ============================================================
+    const grid = document.getElementById('productGrid');
+    const cartSidebar = document.getElementById('cartSidebar');
+    const cartItems = document.getElementById('cartItems');
+    const cartTotal = document.getElementById('cartTotal');
+    const cartBadge = document.getElementById('cartBadge');
+    const cartToggle = document.getElementById('cartToggle');
+    const cartClose = document.getElementById('cartClose');
+    const modal = document.getElementById('quickViewModal');
+    const modalClose = document.getElementById('modalClose');
+
+    // ============================================================
+    // RENDER CATALOGUE
+    // ============================================================
+    function renderProducts(filter = 'all') {
+      const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+      grid.innerHTML = filtered.map(p => `
+          <div class="product-card" data-id="${p.id}">
+            <div class="img-wrap">
+              <img src="${p.image}" alt="${p.name}" loading="lazy" />
+              <button class="quick-view" data-id="${p.id}"><i class="fas fa-eye"></i> Quick View</button>
+              ${p.featured ? '<div class="featured-badge"><i class="fas fa-star"></i> featured</div>' : ''}
+            </div>
+            <div class="info">
+              <div class="name">${p.name}</div>
+              <div class="category"><i class="fas fa-tag"></i> ${p.category}</div>
+              <div class="specs"><i class="fas fa-ruler-combined"></i> ${p.specs}</div>
+              <div class="bottom">
+                <div class="price">$${p.price.toFixed(2)} <small>$${(p.price * 1.25).toFixed(2)}</small></div>
+                <button class="btn-add" data-id="${p.id}"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+
+      // Re-apply entrance stagger
+      document.querySelectorAll('.product-card').forEach((card, i) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        card.style.transition = `opacity 0.5s ease ${i * 0.04}s, transform 0.5s ease ${i * 0.04}s`;
+        requestAnimationFrame(() => {
+          card.style.opacity = '1';
+          card.style.transform = 'translateY(0)';
+        });
+      });
+
+      // Attach events
+      document.querySelectorAll('.product-card .btn-add').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = parseInt(btn.dataset.id);
+          addToCart(id);
+        });
+      });
+
+      document.querySelectorAll('.product-card .quick-view').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = parseInt(btn.dataset.id);
+          openQuickView(id);
+        });
+      });
+    }
+
+    // ============================================================
+    // CART LOGIC
+    // ============================================================
+    function addToCart(id) {
+      const product = products.find(p => p.id === id);
+      if (!product) return;
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+      updateCartUI();
+      cartSidebar.classList.add('open');
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(item => item.id !== id);
+      updateCartUI();
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        removeFromCart(id);
+      } else {
+        updateCartUI();
+      }
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+      const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      cartBadge.textContent = totalItems;
+
+      if (cart.length === 0) {
+        cartItems.innerHTML = `<p style="color:var(--text-muted);text-align:center;padding:40px 0;">Your cart is empty.</p>`;
+        cartTotal.textContent = '$0.00';
+        return;
+      }
+
+      cartItems.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <img src="${item.image}" alt="${item.name}" />
+            <div class="info">
+              <h4>${item.name}</h4>
+              <div class="price">$${item.price.toFixed(2)}</div>
+              <div class="qty-control">
+                <button onclick="changeQty(${item.id}, -1)">−</button>
+                <span>${item.qty}</span>
+                <button onclick="changeQty(${item.id}, 1)">+</button>
+              </div>
+            </div>
+            <button class="remove-item" onclick="removeFromCart(${item.id})"><i class="fas fa-trash-alt"></i></button>
+          </div>
+        `).join('');
+
+      cartTotal.textContent = `$${totalPrice.toFixed(2)}`;
+    }
+
+    // ============================================================
+    // QUICK VIEW MODAL
+    // ============================================================
+    function openQuickView(id) {
+      const product = products.find(p => p.id === id);
+      if (!product) return;
+      document.getElementById('modalImg').src = product.image;
+      document.getElementById('modalName').textContent = product.name;
+      document.getElementById('modalCategory').textContent = product.category;
+      document.getElementById('modalSpecs').textContent = product.specs;
+      document.getElementById('modalPrice').textContent = `$${product.price.toFixed(2)}`;
+      document.getElementById('modalAddBtn').onclick = () => {
+        addToCart(product.id);
+        modal.classList.remove('open');
+      };
+      modal.classList.add('open');
+    }
+
+    modalClose.addEventListener('click', () => modal.classList.remove('open'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('open');
+    });
+
+    // ============================================================
+    // FILTER BUTTONS
+    // ============================================================
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        currentFilter = this.dataset.filter;
+        renderProducts(currentFilter);
+      });
+    });
+
+    // ============================================================
+    // NAVIGATION WITH AUTO SCROLL (FIXED)
+    // ============================================================
+    const pages = document.querySelectorAll('.page');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const logo = document.querySelector('.logo');
+    const allNavTriggers = document.querySelectorAll('[data-page]');
+
+    function switchPage(pageId) {
+      // Hide all pages
+      pages.forEach(p => p.classList.remove('active'));
+      // Show target
+      const target = document.getElementById(pageId);
+      if (target) target.classList.add('active');
+
+      // Update nav active state
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.dataset.page === pageId);
+      });
+
+      // Close mobile nav & cart
+      document.getElementById('navLinks').classList.remove('open');
+      document.getElementById('hamburger').classList.remove('active');
+      cartSidebar.classList.remove('open');
+
+      // ✅ Force scroll to top of page – works reliably
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Attach click events to all navigation elements
+    // navLinks.forEach(a => {
+    //   a.addEventListener('click', function(e) {
+    //     e.preventDefault();
+    //     const page = this.dataset.page;
+    //     if (page) switchPage(page);
+    //   });
+    // });
+
+    logo.addEventListener('click', function(e) {
+      e.preventDefault();
+      switchPage('home');
+    });
+
+    allNavTriggers.forEach(el => {
+      el.addEventListener('click', function(e) {
+        e.preventDefault();
+        const page = this.dataset.page;
+        if (page) switchPage(page);
+      });
+    });
+
+    // ============================================================
+    // MOBILE HAMBURGER
+    // ============================================================
+    const hamburger = document.getElementById('hamburger');
+    const navLinksContainer = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', function() {
+      this.classList.toggle('active');
+      navLinksContainer.classList.toggle('open');
+    });
+
+    // ============================================================
+    // CART SIDEBAR TOGGLE
+    // ============================================================
+    cartToggle.addEventListener('click', () => {
+      cartSidebar.classList.toggle('open');
+    });
+    cartClose.addEventListener('click', () => {
+      cartSidebar.classList.remove('open');
+    });
+    document.addEventListener('click', (e) => {
+      if (cartSidebar.classList.contains('open') && !cartSidebar.contains(e.target) && !cartToggle.contains(e
+        .target)) {
+        cartSidebar.classList.remove('open');
+      }
+    });
+
+    // ============================================================
+    // HEADER SCROLL
+    // ============================================================
+    const header = document.getElementById('mainHeader');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // ============================================================
+    // BACK TO TOP
+    // ============================================================
+    const backBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      backBtn.classList.toggle('visible', window.scrollY > 500);
+    });
+    backBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ============================================================
+    // CONTACT FORM
+    // ============================================================
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('cname').value.trim();
+      const email = document.getElementById('cemail').value.trim();
+      const msg = document.getElementById('cmsg').value.trim();
+      if (!name || !email || !msg) {
+        alert('Please fill in all fields.');
+        return;
+      }
+      alert(
+        `✅ Message sent!\n\nName: ${name}\nEmail: ${email}\nMessage: ${msg}\n\nWe'll get back to you soon.`);
+      this.reset();
+    });
+
+    // ============================================================
+    // 360° RING – PAUSE ON HOVER
+    // ============================================================
+    const ring = document.getElementById('rotatorRing');
+    if (ring) {
+      ring.addEventListener('mouseenter', () => ring.style.animationPlayState = 'paused');
+      ring.addEventListener('mouseleave', () => ring.style.animationPlayState = 'running');
+    }
+
+    // ============================================================
+    // KEYBOARD SHORTCUTS
+    // ============================================================
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        navLinksContainer.classList.remove('open');
+        hamburger.classList.remove('active');
+        cartSidebar.classList.remove('open');
+        modal.classList.remove('open');
+      }
+    });
+
+    // ============================================================
+    // INIT
+    // ============================================================
+    renderProducts('all');
+    console.log('🛒 Masood Online Shop — Navigation fixed, all images are men\'s fashion.');
+  </script>
+
+</body>
+</html>
